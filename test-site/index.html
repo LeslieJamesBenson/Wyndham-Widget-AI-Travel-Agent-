@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Club Wyndham | My Owner Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Top Navigation ── -->
+  <nav class="nav">
+    <a class="nav-logo" href="#">Club <span>Wyndham</span></a>
+    <ul class="nav-links">
+      <li><a href="#">My Dashboard</a></li>
+      <li><a href="#">Search Resorts</a></li>
+      <li><a href="#">My Reservations</a></li>
+      <li><a href="#">Points & Benefits</a></li>
+      <li><a href="#">Vacation Planning</a></li>
+    </ul>
+    <div class="nav-user">
+      <div class="nav-user-avatar">SM</div>
+      <span>Sandra Martinez</span>
+      <span class="vip-badge">Gold VIP</span>
+    </div>
+  </nav>
+
+  <!-- ── Sub Navigation ── -->
+  <div class="subnav">
+    <a class="subnav-tab active" href="#">Overview</a>
+    <a class="subnav-tab" href="#">My Points</a>
+    <a class="subnav-tab" href="#">Reservations</a>
+    <a class="subnav-tab" href="#">Account Settings</a>
+    <a class="subnav-tab" href="#">Wyndham Rewards</a>
+  </div>
+
+  <!-- ── Points Expiry Alert Banner ── -->
+  <div class="alert-banner">
+    ⚠️ <strong>40,000 deposited points expire June 30, 2026.</strong>
+    Don't let them go to waste — <a href="#">view trip options</a> before they expire.
+  </div>
+
+  <!-- ── Main Page Content ── -->
+  <main class="page">
+
+    <!-- Welcome -->
+    <div class="welcome-header">
+      <h1>Welcome back, Sandra.</h1>
+      <p>Your 2026 Use Year is active. Here's an overview of your ownership.</p>
+    </div>
+
+    <!-- Points Summary -->
+    <div class="points-summary">
+      <div class="points-stat">
+        <span class="points-stat-label">Available Points</span>
+        <span class="points-stat-value">520,000</span>
+        <span class="points-stat-sub">2026 Use Year</span>
+      </div>
+      <div class="points-divider"></div>
+      <div class="points-stat">
+        <span class="points-stat-label">Deposited Points</span>
+        <span class="points-stat-value expiring">40,000</span>
+        <span class="points-stat-sub">Expires Jun 30, 2026</span>
+      </div>
+      <div class="points-divider"></div>
+      <div class="points-stat">
+        <span class="points-stat-label">Annual Allocation</span>
+        <span class="points-stat-value">520,000</span>
+        <span class="points-stat-sub">Gold VIP Tier</span>
+      </div>
+      <div class="points-divider"></div>
+      <div class="points-stat">
+        <span class="points-stat-label">Wyndham Rewards</span>
+        <span class="points-stat-value">18,400</span>
+        <span class="points-stat-sub">Linked account</span>
+      </div>
+      <div class="points-divider"></div>
+      <div class="points-stat">
+        <span class="points-stat-label">Transactions Left</span>
+        <span class="points-stat-value">8</span>
+        <span class="points-stat-sub">This Use Year</span>
+      </div>
+    </div>
+
+    <!-- Dashboard Grid -->
+    <div class="dashboard-grid">
+
+      <!-- Left Column -->
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+
+        <!-- Upcoming Reservations -->
+        <div class="card">
+          <div class="card-title">Upcoming Reservations</div>
+          <div class="empty-state">
+            You have no upcoming reservations. <br />
+            <a href="#" style="color: #002855; font-weight: 600;">Start planning your next trip →</a>
+          </div>
+        </div>
+
+        <!-- Past Trips -->
+        <div class="card">
+          <div class="card-title">Recent Trips</div>
+          <div class="reservation-item">
+            <div>
+              <div class="reservation-resort">Club Wyndham Smoky Mountains</div>
+              <div class="reservation-dates">Jul 12 – Jul 19, 2025 · 2BR Deluxe</div>
+            </div>
+            <div class="reservation-points">112,000 pts</div>
+          </div>
+          <div class="reservation-item">
+            <div>
+              <div class="reservation-resort">WorldMark Seaside</div>
+              <div class="reservation-dates">Dec 26 – Dec 31, 2024 · 1BR Standard</div>
+            </div>
+            <div class="reservation-points">52,000 pts</div>
+          </div>
+        </div>
+
+        <!-- Browse Resorts -->
+        <div class="card">
+          <div class="card-title">Your Saved Resorts</div>
+          <div class="resort-grid">
+            <div class="resort-tile">
+              <div class="resort-tile-placeholder">
+                <span class="resort-tile-name">Club Wyndham Clearwater</span>
+              </div>
+            </div>
+            <div class="resort-tile">
+              <div class="resort-tile-placeholder" style="background: linear-gradient(180deg, #b8cce0 0%, #4a6d8c 100%);">
+                <span class="resort-tile-name">Steamboat Springs</span>
+              </div>
+            </div>
+            <div class="resort-tile">
+              <div class="resort-tile-placeholder" style="background: linear-gradient(180deg, #d4e8c8 0%, #5a8a50 100%);">
+                <span class="resort-tile-name">Bonnet Creek, Orlando</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right Column -->
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+
+        <!-- Quick Links -->
+        <div class="card">
+          <div class="card-title">Quick Actions</div>
+          <div class="quick-links">
+            <a class="quick-link-btn" href="#">🔍 Search Available Resorts</a>
+            <a class="quick-link-btn" href="#">📅 Make a Reservation</a>
+            <a class="quick-link-btn" href="#">💰 Deposit Points</a>
+            <a class="quick-link-btn" href="#">🔄 Exchange via RCI</a>
+            <a class="quick-link-btn" href="#">✈️ Book Flights & Activities</a>
+            <a class="quick-link-btn" href="#">📞 Contact Vacation Planning</a>
+          </div>
+        </div>
+
+        <!-- VIP Benefits -->
+        <div class="card">
+          <div class="card-title">Gold VIP Benefits</div>
+          <div style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #555;">
+            <div>✅ Express reservations: 10 months out</div>
+            <div>✅ VIP discounted points rates</div>
+            <div>✅ Bonus transactions included</div>
+            <div>✅ Priority Vacation Planning access</div>
+            <div style="color: #aaa;">⬜ Platinum: 1M+ points/year</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    © 2026 Travel + Leisure Co. / Wyndham Destinations. This is a test environment. |
+    <a href="#" style="color: #aaa;">Privacy Policy</a> ·
+    <a href="#" style="color: #aaa;">Terms of Use</a>
+  </footer>
+
+  <!-- ── Widget Mount Point ── -->
+  <!-- The Travel Guide widget will be injected here by React -->
+  <div id="travel-guide-widget"></div>
+
+  <!-- Mock owner data available globally for the widget during development -->
+  <script src="mock-data.js"></script>
+
+</body>
+</html>

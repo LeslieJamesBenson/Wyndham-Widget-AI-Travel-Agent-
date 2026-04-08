@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "Bash(npx tsx:*)",
+      "Bash(curl -s http://localhost:3001/api/owner/owner-martinez-001)",
+      "Read(//c/Users/Ljben/Coding Examples/Cursor/WyndhamWidget/**)",
+      "Bash(npx --yes node -e \"const d=require\\('fs'\\).readFileSync\\('/dev/stdin','utf8'\\);const o=JSON.parse\\(d\\);console.log\\('alert:',JSON.stringify\\(o.alert\\)\\);console.log\\('owner.firstName:',o.owner?.firstName\\);\" kill %1)",
+      "Bash(netstat -ano)",
+      "Bash(xargs -r taskkill /PID /F)",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(node --import tsx/esm -e ':*)",
+      "Bash(npm install:*)"
+    ]
+  }
+}

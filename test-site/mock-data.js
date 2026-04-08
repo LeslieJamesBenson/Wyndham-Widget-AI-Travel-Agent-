@@ -1,0 +1,43 @@
+const MOCK_OWNER = {
+  id: "owner-martinez-001",
+  firstName: "Sandra",
+  lastName: "Martinez",
+  email: "sandra.martinez@email.com",
+  vipTier: "Gold",
+  homeResort: "Club Wyndham Bonnet Creek",
+  points: {
+    annualAllocation: 520000,
+    available: 520000,
+    deposited: 40000,
+    depositedExpiry: "2026-06-30",
+    rollover: 0,
+    useYear: 2026,
+  },
+  reservationTransactionsRemaining: 8,
+  bookingHistory: [
+    {
+      id: "res-001",
+      resort: "Club Wyndham Smoky Mountains",
+      checkIn: "2025-07-12",
+      checkOut: "2025-07-19",
+      pointsUsed: 112000,
+      unitType: "2BR Deluxe",
+    },
+    {
+      id: "res-002",
+      resort: "WorldMark Seaside",
+      checkIn: "2024-12-26",
+      checkOut: "2024-12-31",
+      pointsUsed: 52000,
+      unitType: "1BR Standard",
+    },
+  ],
+  preferences: {
+    familySize: 4,
+    typicalTravelSeason: ["summer", "winter"],
+    favoriteDestinationTypes: ["beach", "theme-park"],
+    savedResorts: ["Club Wyndham Clearwater", "Club Wyndham Steamboat Springs"],
+  },
+  wyndhamRewardsBalance: 18400,
+  maintenanceFeeCurrent: true,
+};
